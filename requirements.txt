@@ -1,0 +1,12 @@
+# Synthetic data generation (installs its own Blender on first run)
+blenderproc>=2.7
+
+# Mesh conversion and point-cloud handling
+numpy>=1.24,<2.0
+trimesh>=4.0
+open3d>=0.18
+
+# Training and evaluation (PointNet / PointNet++)
+# For a CUDA build, install torch first from https://pytorch.org/get-started/locally/
+torch>=2.1
+matplotlib>=3.7

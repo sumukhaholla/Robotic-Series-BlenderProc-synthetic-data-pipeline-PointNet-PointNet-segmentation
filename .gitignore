@@ -1,0 +1,15 @@
+# Python virtual environment
+pn_env/
+venv/
+.venv/
+
+# Generated datasets (regenerate with generate_dataset.py)
+dr_dataset_bproc/
+dr_ply_bproc/
+
+
+# Editor and OS clutter
+.vscode/
+__pycache__/
+*.pyc
+.DS_Store
